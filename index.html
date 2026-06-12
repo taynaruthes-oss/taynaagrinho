@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte - O Futuro é Verde</title>
+    <style>
+        /* Configurações Gerais e Cores */
+        :root {
+            --verde-principal: #2E7D32;
+            --verde-limao: #7CB342;
+            --laranja-sol: #F57C00;
+            --azul-tecnologia: #0288D1;
+            --branco-fundo: #F5F7F8;
+            --texto-escuro: #212121;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--branco-fundo);
+            color: var(--texto-escuro);
+            overflow-x: hidden;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, var(--verde-principal), var(--verde-limao));
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        /* Seção Principal */
+        main {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Cards Interativos */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid transparent;
+        }
+
+        /* Cores individuais para interatividade dos cards */
+        .card-tecnologia { border-bottom-color: var(--azul-tecnologia); }
+        .card-sustentavel { border-bottom-color: var(--verde-limao); }
+        .card-economia { border-bottom-color: var(--laranja-sol); }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .card icon {
+            font-size: 3.5rem;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Painel Interativo de Curiosidades */
+        .painel-interativo {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin-top: 50px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        .painel-interativo h2 {
+            color: var(--verde-principal);
+            margin-bottom: 20px;
+        }
+
+        .botoes-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .btn-agro {
+            background-color: var(--verde-principal);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-agro:hover {
+            transform: scale(1.05);
+            filter: brightness(1.1);
+        }
+
+        /* Cores diferentes para os botões */
+        #btn-1 { background-color: var(--azul-tecnologia); }
+        #btn-2 { background-color: var(--verde-limao); }
+        #btn-3 { background-color: var(--laranja-sol); }
+
+        .caixa-texto {
+            background-color: var(--branco-fundo);
+            padding: 25px;
+            border-radius: 12px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: #444;
+            border-left: 5px solid var(--verde-principal);
+            transition: all 0.3s ease;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b4314;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>O Agro é Forte</h1>
+        <p>Alimentando o mundo, movendo a economia e abraçando a tecnologia!</p>
+    </header>
+
+    <main>
+        <div class="grid-cards">
+            <div class="card card-tecnologia">
+                <icon>🚜</icon>
+                <h3>Alta Tecnologia</h3>
+                <p>Drones, GPS, inteligência artificial e maquinários autônomos garantem a precisão máxima desde o plantio até a colheita.</p>
+            </div>
+
+            <div class="card card-sustentavel">
+                <icon>🌱</icon>
+                <h3>Sustentabilidade</h3>
+                <p>O agro moderno foca na preservação. Técnicas como o plantio direto e rotação de culturas protegem o nosso solo e a água.</p>
+            </div>
+
+            <div class="card card-economia">
+                <icon>💰</icon>
+                <h3>Força Econômica</h3>
+                <p>Responsável por grande parte do PIB e por gerar milhões de empregos, garantindo o sustento e o crescimento do país.</p>
+            </div>
+        </div>
+
+        <div class="painel-interativo">
+            <h2>Clique e Descubra o Poder do Agro!</h2>
+            <p style="margin-bottom: 20px; color: #666;">Selecione um tema abaixo para ver um fato marcante sobre o setor:</p>
+            
+            <div class="botoes-container">
+                <button class="btn-agro" id="btn-1" onclick="mudarFato('tecnologia')">Tecnologia no Campo</button>
+                <button class="btn-agro" id="btn-2" onclick="mudarFato('producao')">Alimentação Mundial</button>
+                <button class="btn-agro" id="btn-3" onclick="mudarFato('ambiente')">Preservação</button>
+            </div>
+
+            <div class="caixa-texto" id="caixa-fato">
+                Clique em um dos botões coloridos acima para exibir uma informação incrível!
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Orgulho de ser Agro. Desenvolvido com foco no futuro.</p>
+    </footer>
+
+    <script>
+        function mudarFato(tipo) {
+            const caixa = document.getElementById('caixa-fato');
+            
+            if (tipo === 'tecnologia') {
+                caixa.innerText = "🚀 Sabia que os fazendeiros usam satélites e sensores em tempo real para saber exatamente quanta água e nutrientes cada planta precisa?";
+                caixa.style.borderLeftColor = "var(--azul-tecnologia)";
+            } else if (tipo === 'producao') {
+                caixa.innerText = "🌽 O agro brasileiro produz alimentos suficientes para nutrir mais de 800 milhões de pessoas ao redor de todo o planeta!";
+                caixa.style.borderLeftColor = "var(--verde-limao)";
+            } else if (tipo === 'ambiente') {
+                caixa.innerText = "🌳 Graças ao Código Florestal, os produtores rurais brasileiros são os que mais preservam vegetação nativa dentro de suas propriedades no mundo.";
+                caixa.style.borderLeftColor = "var(--laranja-sol)";
+            }
+            
+            // Pequeno efeito visual de clique
+            caixa.style.transform = "scale(1.02)";
+            setTimeout(() => {
+                caixa.style.transform = "scale(1)";
+            }, 150);
+        }
+    </script>
+</body>
+</html>
